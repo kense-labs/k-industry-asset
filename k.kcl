@@ -1,6 +1,6 @@
 package {
     name = "industry_asset"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1858 K 设备资产标识 (行业与生态 / 工业数据)"
