@@ -1,0 +1,8 @@
+{
+  "scope": "ISA-95 工业设备资产四级层级标识编码 (Site/Area/Line/Unit)，校验各级正整数界限并生成确定性唯一资产编码。",
+  "domain": "合法与越界四级工厂资产坐标共 16 组资产标识验证。",
+  "mutant": [
+    "    let key = site * 1000000 + area * 10000 + line * 100 + unit;",
+    "    let key = site * 1000000 + area * 10000 + line * 10 + unit;"
+  ]
+}
