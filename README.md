@@ -1,6 +1,6 @@
 # k-industry-asset
 
-K1858 · 设备资产标识 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1858 · 设备资产标识 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 ISA-95 工业设备资产四级层级标识编码 (Site/Area/Line/Unit)，校验各级正整数界限并生成确定性唯一资产编码。
 
@@ -11,7 +11,7 @@ ISA-95 工业设备资产四级层级标识编码 (Site/Area/Line/Unit)，校验
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import industry_asset;`：
 
 ```sh
-k add kense-labs/k-industry-asset --version "^0.1.0"
+k add kense-labs/k-industry-asset --version "^0.1.1"
 k lock
 k audit
 ```
